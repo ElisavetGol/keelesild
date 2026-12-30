@@ -6,7 +6,8 @@
 - Õppija valib keeletaseme A1, A2, B1, B2 või C1.
 - Samad kuus teemat pakuvad igal keeletasemel eraldi õpieesmärki.
 - Õppija tutvub sõnavaraga ja teeb enesekontrolli.
-- Õppija valmistab ette õpilasmentorile küsimusi ja märgib vestlusülesande tehtuks.
+- Uuendatud **Minu õpilasmentor** pakub ülevaadet, tasemele vastavaid küsimusi, vestluse ettevalmistust, näidiskohtumise märkimist, ühist tööd, tagasisidet, refleksiooni ja koostöö edenemist.
+- Õppija märgib vestlusülesande tehtuks.
 - Õppija koostab ühisprojekti näidiskavandi.
 - Õpilasmentori näidisvaates saab projekti lugeda ja anda tagasisidet.
 - Õppija saab tagasisidet lugeda, reflekteerida ja vaadata edusamme.
