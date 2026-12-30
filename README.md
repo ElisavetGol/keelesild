@@ -1,9 +1,14 @@
 
-# KeeleSild – õpilaste koostöine eesti keele õpikeskkond
 
-**KeeleSild** on veebipõhine interaktiivne õpikeskkonna prototüüp, mis toetab eri koolide õpilaste eesti keele kasutamist koostöiste ülesannete ja õpilasmentorluse kaudu.
+# KeeleSild – õpime eesti keelt digiloovuse kaudu
 
-🌉 **Prototüüp:** https://elisavetgol.github.io/keelesild/
+**KeeleSild** on kooliõpilastele mõeldud koostöise digitaalse õpikeskkonna prototüüp, kus eesti keele õppimine on ühendatud digiloovuse, projektõppe ja õpilasmentorlusega.
+
+KeeleSillas arendavad õpilased eesti keele oskust praktiliste digiloovtööde kaudu. Nad saavad luua veebilehti, interaktiivseid viktoriine, digilugusid, digiplakateid ja muid digitaalseid õppetooteid.
+
+Õppimist toetab koostöö eri koolide õpilaste vahel. Eesti keelt hästi valdavad õpilasmentorid aitavad õppijatel suhelda, kavandada ülesandeid, luua digitaalseid töid ja saada konstruktiivset tagasisidet.
+
+🌉 **Interaktiivne prototüüp:** https://elisavetgol.github.io/keelesild/
 
 💻 **GitHubi repositoorium:** https://github.com/ElisavetGol/keelesild
 
@@ -11,28 +16,32 @@
 
 ## 1. Probleem ja vajadus
 
-Eesti keelt teise keelena õppival õpilasel ei pruugi olla piisavalt võimalusi kasutada eesti keelt tähenduslikes suhtlusolukordades koos eestikeelsete eakaaslastega.
+Eesti keelt teise keelena õppivatel kooliõpilastel ei pruugi olla piisavalt võimalusi kasutada eesti keelt praktilistes ja tähenduslikes suhtlusolukordades.
 
-Üksnes sõnavara õppimisest ja testide lahendamisest ei piisa suhtlusjulguse ning koostööoskuste arendamiseks.
+Traditsioonilised sõnavara- ja grammatikaharjutused on keeleõppes vajalikud, kuid need ei taga alati piisavalt võimalusi keelt iseseisvalt kasutada, oma ideid väljendada ja teistega koostööd teha.
 
-Projekt pakub välja juhendatud õpikeskkonna, kus eri koolide õpilased saavad harjutada eesti keelt praktiliste ülesannete kaudu.
+Samal ajal on digitehnoloogiad õpilaste igapäevaelu oluline osa. Digivahendeid saab kasutada mitte ainult teabe tarbimiseks, vaid ka õppimiseks, loominguliseks eneseväljenduseks ja ühiste projektide loomiseks.
 
-Koostöö on kavandatud õpetaja korraldatud õpipaarides, mitte juhusliku suhtlusena võõraste kasutajatega.
+KeeleSild ühendab need kaks valdkonda: **eesti keele õppimise ja digitaalse loovtöö**.
+
+Õpilane ei õpi keelt ainult harjutusi lahendades, vaid kasutab eesti keelt oma digitaalse projekti kavandamisel, loomisel ja esitlemisel.
 
 ## 2. Projekti eesmärk
 
-Projekti eesmärk on luua ja katsetada **KeeleSilla interaktiivset õpikeskkonna prototüüpi**, mis ühendab tasemekohased õppematerjalid, suhtlusharjutused, õpilasmentorluse, ühise projekti, tagasiside ja refleksiooni üheks arusaadavaks õpiteekonnaks.
+Projekti eesmärk on luua ja katsetada interaktiivset õpikeskkonna prototüüpi, mis toetab eesti keele õppimist digiloovuse ning eri koolide õpilaste koostöö kaudu.
 
-**Oodatavad õpitulemused:**
+KeeleSild aitab õpilastel:
 
-Õppija saab valitud keeletasemele vastavate ülesannete abil:
-
-- arendada eestikeelset eneseväljendusoskust;
-- harjutada küsimuste esitamist ja neile vastamist;
-- osaleda eestikeelsetes vestlustes;
-- teha koostööd teise kooli õpilasega;
-- saada ja kasutada konstruktiivset tagasisidet;
+- arendada eestikeelset suulist ja kirjalikku eneseväljendusoskust;
+- kasutada eesti keelt praktiliste ülesannete täitmisel;
+- arendada digipädevust ja digitaalse sisu loomise oskusi;
+- kavandada ja luua erinevaid digitaalseid loovtöid;
+- teha koostööd teiste koolide õpilastega;
+- õppida kaaslastelt ja õpilasmentoritelt;
+- anda ning vastu võtta konstruktiivset tagasisidet;
 - reflekteerida oma õppimist ja arengut.
+
+Projekti keskne põhimõte on **õppimine loomise ja koostöö kaudu**.
 
 ## 3. Sihtrühmad ja rollid
 
@@ -40,52 +49,99 @@ KeeleSild on mõeldud kolmele peamisele kasutajarühmale.
 
 ### 3.1. Õppija
 
-Kooliõpilane, kes õpib eesti keelt teise keelena ja soovib turvalises keskkonnas arendada oma suhtlusoskust.
+Õppija on kooliõpilane, kes õpib eesti keelt teise keelena ja soovib arendada oma keeleoskust praktiliste digiprojektide kaudu.
 
 Õppija saab:
 
 - valida sobiva keeletaseme;
-- tutvuda õppematerjalidega;
-- täita harjutusi ja praktilisi ülesandeid;
-- valmistuda vestlusteks;
-- teha koostööd õpilasmentoriga;
-- saada tagasisidet ja reflekteerida oma õppimist.
+- valida õppeteema ja digiprojekti;
+- tutvuda õppematerjalide ja juhistega;
+- kavandada oma digitaalset loovtööd;
+- luua veebilehe, viktoriini, digiloo või digiplakati;
+- valmistuda õpilasmentoriga suhtlemiseks;
+- saada tagasisidet;
+- analüüsida oma õppimist.
 
 ### 3.2. Õpilasmentor ehk õpipartner
 
-Eesti keelt hästi valdav teise kooli õpilane, kes aitab õppijal eesti keeles suhelda.
+Õpilasmentor on eesti keelt hästi valdav kooliõpilane, kes toetab õppijat ühise projekti käigus.
 
-Õpilasmentori ülesanded on:
+Õpilasmentor:
 
-- julgustada õppijat eesti keelt kasutama;
-- esitada küsimusi ja toetada vestlust;
-- osaleda ühistes ülesannetes;
-- jagada oma teadmisi ja kogemusi;
-- anda sõbralikku ning konstruktiivset tagasisidet.
+- aitab õppijal eesti keelt kasutada;
+- esitab suunavaid küsimusi;
+- toetab projektiidee kavandamist;
+- aitab selgitada keerulisemaid väljendeid;
+- osaleb koostöistes õppetegevustes;
+- annab sõbralikku ja konstruktiivset tagasisidet.
+
+Õpilasmentor ei tee ülesandeid õppija eest, vaid aitab tal iseseisvalt õppida.
 
 ### 3.3. Õpetaja või koordinaator
 
-Õpetaja korraldab ja juhendab õpilaste koostööd.
+Õpetaja korraldab õpilaste koostööd ja toetab õppetegevuste läbiviimist.
 
-Tema kavandatavad ülesanded on:
+Õpetaja kavandatavad ülesanded on:
 
-- moodustada õpipaarid;
-- määrata õppetegevused;
-- korraldada kohtumised;
-- jälgida õpilaste edenemist;
-- tagada turvaline suhtluskeskkond.
+- moodustada õpipaarid või meeskonnad;
+- valida sobivad õppetegevused;
+- korraldada koolidevahelist koostööd;
+- juhendada digiloovtööde loomist;
+- jälgida õppijate arengut;
+- tagada turvaline õpikeskkond.
 
-**Märkus:** õpetaja töövaade on praegu kavandamisjärgus. Prototüübis on olemas õppija ja õpilasmentori näidisvaated.
+**Märkus:** õpetaja töövaade on praegu kavandatav funktsioon ega ole prototüübis veel täielikult realiseeritud.
 
-Konkreetne vanuserühm, osalevad koolid ja õpipaaride moodustamise põhimõtted täpsustatakse projekti arendamise käigus.
+Konkreetne sihtrühma vanusevahemik ja osalevad koolid täpsustatakse projekti arendamise käigus.
 
-## 4. Õpiteekonna ülesehitus
+## 4. Pedagoogiline lähenemine
 
-KeeleSillas on õppimine kavandatud järjestikuste etappidena.
+KeeleSilla õppemudel ühendab mitu pedagoogilist lähenemist.
 
-### 4.1. Keeletaseme valimine
+### Projektõpe
 
-Õppija valib sobiva eesti keele taseme:
+Õpilased omandavad teadmisi ja oskusi praktiliste digiprojektide kavandamise ning loomise kaudu.
+
+Igal projektil on eesmärk, tööprotsess ja digitaalne lõpptulemus.
+
+### Koostöine õppimine
+
+Õpilased arutavad ideid, jagavad ülesandeid, loovad digitaalseid töid ja analüüsivad tulemusi.
+
+### Õpilasmentorlus
+
+Eesti keelt hästi valdavad õpilased toetavad õppijaid suhtlemisel ja ühiste ülesannete täitmisel.
+
+### Võrgustikupõhine õppimine
+
+KeeleSilla kavandatav õppemudel ühendab eri koolide õpilasi ühiste õpitegevuste kaudu.
+
+### Suhtluspõhine keeleõpe
+
+Eesti keelt kasutatakse tähenduslikes olukordades: ideede arutamisel, projektitekstide kirjutamisel ja tööde esitlemisel.
+
+### Refleksioon ja tagasiside
+
+Õpilased saavad tagasisidet ning analüüsivad, mida nad õppisid ja kuidas oma tööd edasi arendada.
+
+Täpsem pedagoogiline käsitlus on kirjeldatud dokumendis [teooria.md](docs/teooria.md). Dokument vajab ajakohastamist vastavalt uuele digiloovuse kesksele kontseptsioonile.
+
+## 5. Õpiteekonna ülesehitus
+
+KeeleSilla õppetegevused on kavandatud järgmiste etappidena.
+
+1. **Keeletaseme valimine** – õppija valib sobiva eesti keele taseme.
+2. **Õppeteema valimine** – õppija valib huvipakkuva teema.
+3. **Digiprojekti valimine** – õppija otsustab, millist digitaalset toodet luua.
+4. **Ettevalmistus** – õppija tutvub juhiste ja vajaliku sõnavaraga.
+5. **Digiloovtöö loomine** – õppija kavandab ja loob oma projekti.
+6. **Koostöö õpilasmentoriga** – õppija arutab ideid ja saab tuge.
+7. **Tagasiside ja parandused** – õppija täiendab oma tööd.
+8. **Esitlemine ja refleksioon** – õppija tutvustab tulemust ning analüüsib oma arengut.
+
+## 6. Keeletasemed
+
+KeeleSild võimaldab valida järgmiste keeletasemete vahel:
 
 - A1
 - A2
@@ -95,173 +151,224 @@ KeeleSillas on õppimine kavandatud järjestikuste etappidena.
 
 Keeletasemed lähtuvad Euroopa keeleõppe raamdokumendist (CEFR).
 
-Prototüübi õppematerjalid on esialgsed näidised ega ole ametlik keeletaseme hindamise vahend.
+Õppetegevuste keeleline keerukus sõltub valitud tasemest.
 
-### 4.2. Õppeteema valimine
+Näiteks veebilehe loomisel:
 
-Õppija saab valida järgmiste teemade vahel:
+| Keeletase | Näide õppetegevusest |
+|---|---|
+| A1 | Õppija kirjutab lühikesi lauseid ja lisab piltidele nimetused. |
+| A2 | Õppija koostab lihtsaid kirjeldusi ja lühikesi tekste. |
+| B1 | Õppija kirjutab seotud teksti ning põhjendab oma valikuid. |
+| B2 | Õppija võrdleb teavet ja esitab argumenteeritud seisukohti. |
+| C1 | Õppija loob põhjalikke tekste, analüüsib allikaid ja arvestab sihtrühmaga. |
 
-1. Saame tuttavaks
-2. Minu kool ja õppimine
-3. Hobid ja vaba aeg
-4. Minu kodulinn
-5. Igapäevased olukorrad
-6. Meedia ja digimaailm
+Need on projektis koostatud näited, mitte ametlikud CEFR-i hindamiskirjeldused.
 
-Õpiteemade eesmärgid ja ülesanded kohandatakse valitud keeletasemele.
+Prototüübi õppematerjalid vajavad edasist pedagoogilist täiustamist.
 
-### 4.3. Õppematerjalid ja harjutused
+## 7. Õppeteemad
 
-Õppija tutvub teemakohaste õppematerjalidega, õpib uusi väljendeid ning kontrollib oma teadmisi.
+KeeleSillas on kuus peamist õppeteemat.
 
-### 4.4. Koostöö õpilasmentoriga
+1. **Saame tuttavaks**
+2. **Minu kool ja õppimine**
+3. **Hobid ja vaba aeg**
+4. **Minu kodulinn**
+5. **Igapäevased olukorrad**
+6. **Meedia ja digimaailm**
 
-Õppija valmistab ette küsimused ning osaleb juhendatud suhtlusülesandes koos õpilasmentoriga.
+Õpilased saavad valida teemaga seotud digiloovtöö või kavandada oma projektiidee.
 
-### 4.5. Ühisprojekt
+Näiteks:
 
-Õpilased saavad luua ühise digitaalse töö, näiteks kodulinna tutvustuse, intervjuu või esitluse.
+| Õppeteema | Võimalik digiloovtöö |
+|---|---|
+| Saame tuttavaks | Interaktiivne tutvustusleht |
+| Minu kool ja õppimine | Kooli tutvustav veebileht |
+| Hobid ja vaba aeg | Digitaalne ajakiri või viktoriin |
+| Minu kodulinn | Interaktiivne reisijuht |
+| Igapäevased olukorrad | Olukorrapõhine õppeviktoriin |
+| Meedia ja digimaailm | Digiplakat või infograafika |
 
-### 4.6. Tagasiside ja refleksioon
+Need on näidisprojektid. Õppijad võivad valida ka teisi sobivaid teemasid ja digitaalse töö vorme.
 
-Pärast ülesande täitmist saab õppija tagasisidet, täiendab vajadusel oma tööd ning analüüsib õpikogemust.
+## 8. Digiprojektide tüübid
 
-## 5. Prototüübis olemasolevad võimalused
+KeeleSilla prototüüp keskendub neljale peamisele digitaalse loovtöö vormile.
 
-KeeleSilla interaktiivses prototüübis on loodud järgmised funktsioonid:
+### 8.1. Veebileht
 
-- Õppija ja õpilasmentori eraldi näidisvaated.
-- Keeletaseme A1–C1 valimine.
-- Kuue õppeteema kuvamine.
-- Tasemele vastavate õpieesmärkide näited.
-- Lühikesed õppetekstid ja sõnavara.
-- Enesekontrolli ülesanded.
-- Õpilasmentoriga vestluse ettevalmistamine.
-- Tasemele vastavad näidisküsimused.
-- Ühise ülesande ja kohtumise näidisvaated.
-- Ühisprojekti kavandi koostamine.
-- Projekti näidisena mentorile esitamine.
-- Mentori kirjaliku tagasiside lisamine.
-- Õppija refleksioon.
-- Edenemise ja saavutusmärkide kuvamine.
+Õpilane koostab eestikeelse veebilehe, millel on pealkiri, tekst ja visuaalne kujundus.
 
-**Oluline:** koostöö kahe kasutajarolli vahel on prototüübis simuleeritud. Reaalset andmevahetust erinevate kasutajate vahel veel ei toimu.
+### 8.2. Interaktiivne viktoriin
 
-## 6. Piirangud ja edasine arendus
+Õpilane loob eestikeelseid küsimusi ja vastusevariante ning kujundab interaktiivse õppetegevuse.
 
-KeeleSild on praegu staatiline veebipõhine näidisprototüüp.
+### 8.3. Digilugu
 
-Andmed salvestatakse kasutaja veebilehitseja `localStorage`-isse.
+Õpilane koostab digitaalse loo, kasutades teksti ja visuaalseid elemente.
+
+### 8.4. Digiplakat
+
+Õpilane loob eestikeelse digitaalse plakati või infograafika.
+
+Kõigi projektide puhul on oluline nii digitaalse sisu loomine kui ka eesti keele eesmärgipärane kasutamine.
+
+## 9. Prototüübis olemasolevad võimalused
+
+KeeleSilla interaktiivses näidisprototüübis on olemas:
+
+- õppija ja õpilasmentori näidisrollid;
+- keeletaseme A1–C1 valimine;
+- kuue õppeteema valimine;
+- erinevate digiprojekti vormide valimine;
+- digiprojekti loovstuudio;
+- projekti teksti sisestamine ja muutmine;
+- loodava digitaalse töö eelvaade;
+- HTML-faili allalaadimise võimalus;
+- õpilasmentoriga suhtlemise ettevalmistamine;
+- näidisena tagasiside andmine;
+- refleksiooni ja edenemise jälgimise võimalused.
+
+**Oluline:** prototüübi funktsioonid on demonstratiivsed.
+
+Õppija ja õpilasmentori vaheline suhtlus on simuleeritud ühes brauseris. Tegelikku reaalajas koostööd erinevate kasutajate vahel ei toimu.
+
+## 10. Piirangud ja edasine arendus
+
+KeeleSild on praegu õppeotstarbeline veebipõhine prototüüp.
+
+Andmed salvestatakse kasutaja veebilehitseja kohalikku andmesalvestusse (`localStorage`).
 
 Praegu puuduvad:
 
 - päris kasutajakontod;
 - keskne andmebaas;
-- reaalajas vestlus;
+- eri seadmete vaheline andmete sünkroonimine;
+- reaalajas koostöö;
 - automaatne õpipaaride moodustamine;
-- tegelik kohtumiste korraldamine;
-- õpetaja eraldi töövaade.
+- õpetaja täielik töövaade.
 
-### Kavandatud edasiarendused
+### Kavandatud arendused
 
-Järgmistes arendusetappides soovime:
+- Täiustada A1–C1 tasemekohaseid ülesandeid.
+- Lisada rohkem digiloovtööde näiteid ja juhiseid.
+- Arendada projektide koostöist loomist.
+- Täpsustada õpilasmentori ülesandeid.
+- Luua õpetaja töövaade.
+- Viia läbi prototüübi kasutajatestimine.
+- Parandada keskkonda kasutajate tagasiside põhjal.
+- Analüüsida alaealiste turvalisuse ja andmekaitse nõudeid.
 
-1. Täiendada A1–C1 õppematerjale ja suhtlusülesandeid.
-2. Luua rohkem interaktiivseid keeleharjutusi.
-3. Arendada õpilaste ühiseid projekte ja koostöövõimalusi.
-4. Täpsustada õpilasmentori ülesandeid ja tagasiside kriteeriume.
-5. Kavandada õpetaja või koordinaatori töövaade.
-6. Testida prototüübi kasutatavust sihtrühma esindajatega.
-7. Analüüsida kasutajatestimise tulemusi ja täiustada prototüüpi.
-8. Uurida tehnilisi ning andmekaitselisi nõudeid päris koolikasutuseks.
+### Turvalisus
 
-### Andmekaitse ja turvalisus
+KeeleSilda ei tohi praegusel kujul kasutada päris õpilaste isikuandmete talletamiseks.
 
-KeeleSild on praegu õppeprojekt.
+Alaealiste tegelik koostöö peab toimuma kooli korraldatud ja juhendatud keskkonnas.
 
-Prototüüpi ei tohi sisestada päris õpilaste isikuandmeid ega konfidentsiaalset teavet.
+## 11. Õppeainete lõiming
 
-Alaealiste tegelik suhtlus peab toimuma kooli korraldatud ja juhendatud keskkonnas.
+KeeleSilla õppemudel võimaldab lõimida kolme kooliainet.
 
-## 7. Rühmatöö ja vastutajad
+### Eesti keel teise keelena
+
+- Suuline ja kirjalik eneseväljendus.
+- Sõnavara ja tekstiloome.
+- Suhtlemine ja argumenteerimine.
+- Projektide esitlemine.
+
+### Informaatika
+
+- Digitaalse sisu loomine.
+- Veebitehnoloogiate kasutamine.
+- Digivahendite eesmärgipärane valimine.
+- Teabe otsimine ja hindamine.
+- Digitaalsete projektide kavandamine.
+
+### Kunst
+
+- Visuaalne kujundus.
+- Kompositsioon.
+- Värvide ja kirjatüüpide valimine.
+- Digitaalse töö loetavus ja kasutajasõbralikkus.
+
+Täpsed õpitulemused ning hindamiskriteeriumid tuleb kooskõlastada aineõpetajate ja õppejõuga.
+
+## 12. Projektimeeskond
 
 Projekt valmib rühmatööna.
 
-| Rühmaliige | Roll ja ülesanded |
+| Rühmaliige | Kavandatav vastutusvaldkond |
 |---|---|
-| Kristina Lotogoltseva | Õppesisu, dokumentatsioon ja pedagoogiline kavandamine |
 | Jelizaveta Golubeva | Prototüübi arendamine ja kujundus |
+| Kristina Lotogoltseva | Õppesisu ja pedagoogiline kavandamine |
 | Roman Kin | Kasutajatestimine ja esitlemine |
 
-Tööjaotust täpsustatakse vastavalt rühmaliikmete tegelikule panusele. Vajadusel võivad rollid kattuda.
+**Märkus:** tegemist on esialgse tööjaotuse ettepanekuga. Rühmaliikmete osalemine ja vastutusvaldkonnad vajavad lõplikku kinnitamist.
 
-## 8. Töökorraldus ja õppimise tõendid
+## 13. Töökorraldus ja dokumentatsioon
 
-Projektitöö korraldamiseks kasutame GitHubi.
+Projekti arendamiseks kasutatakse GitHubi.
 
-### GitHub Issues
+GitHub võimaldab:
 
-Issues-keskkonnas kirjeldame arendusülesandeid, määrame vastutajad ja jälgime ülesannete täitmist.
-
-**Ülesannete loend:** lisatakse pärast Issues-ülesannete loomist.
-
-### GitHub Projects / Kanban
-
-Projektitöö kavandamiseks on plaanis kasutada Kanban-tahvlit järgmiste olekutega:
-
-- To do
-- In progress
-- Done
-
-**Kanban-tahvli link:** lisatakse pärast tahvli loomist.
+- säilitada projektifaile;
+- jälgida muudatuste ajalugu;
+- dokumenteerida arendusetappe;
+- kavandada ülesandeid;
+- korraldada rühmatööd;
+- koguda õppimise ja arendamise tõendeid.
 
 ### Projekti dokumentatsioon
 
-Projekti dokumentatsioon koondatakse `docs`-kausta.
+Dokumentatsioon asub kaustas [docs](docs/).
 
-Kavandatud dokumendid:
+- [Projekti kirjeldus](docs/projekti-kirjeldus.md)
+- [Kasutajapersoonad](docs/persoonad.md)
+- [Kasutusstsenaariumid](docs/kasutusstsenaariumid.md)
+- [Pedagoogiline ja teoreetiline alus](docs/teooria.md)
+- [Projekti ajakava](docs/ajakava.md)
+- [Kasutajatestimise plaan](docs/testimine.md)
 
-- `projekti-kirjeldus.md` – projekti probleem, eesmärk ja sihtrühm;
-- `persoonad.md` – kasutajapersoonad;
-- `kasutusstsenaariumid.md` – kasutusstsenaariumid;
-- `teooria.md` – pedagoogiline ja teoreetiline taust;
-- `ajakava.md` – tööplaan ja vastutajad;
-- `testimine.md` – prototüübi testimise kirjeldus ja tulemused;
-- `vahekokkuvote.md` – vahekokkuvõte ja arendusotsused;
-- `lopukokkuvote.md` – lõppkokkuvõte ja refleksioon.
+**Märkus:** osa dokumentatsioonist kirjeldab projekti varasemat, keeleharjutustele keskendunud kontseptsiooni. Dokumendid ajakohastatakse vastavalt digiloovusele suunatud õppemudelile.
 
-### Õpitulemuste maatriks
+### GitHub Issues ja Kanban
 
-Projekti dokumentatsioonile lisatakse kolme õppeaine õpitulemuste ja tõendite maatriks.
+Projektis on kavandatud kasutada:
 
-Maatriksis seotakse õpitulemused konkreetsete tegevuste ja tõenditega.
+- **GitHub Issues** – ülesannete kirjeldamiseks ja vastutajate määramiseks;
+- **GitHub Projects / Kanban** – tööde planeerimiseks ja edenemise jälgimiseks.
 
-### Kasutajatestimine
+Issues-ülesanded ja Kanban-tahvel luuakse pärast rühmaliikmete vaheliste kokkulepete kinnitamist.
 
-Prototüüpi on kavas testida kasutajatega.
+## 14. Kasutajatestimine
 
-Testimisel kogutakse tähelepanekuid selle kohta, kas kasutajad:
+KeeleSilla prototüübi kasutatavust on kavas testida.
 
-- mõistavad keskkonna eesmärki;
-- oskavad valida sobiva keeletaseme;
-- leiavad vajalikud õppeteemad;
-- mõistavad õpilasmentori rolli;
-- saavad aru ühise ülesande täitmisest;
-- leiavad tagasiside ja refleksiooni võimalused.
+Testimise käigus soovime teada saada:
 
-Testimise tulemused ning nende põhjal tehtud muudatused dokumenteeritakse.
+- Kas õpilane mõistab õpikeskkonna eesmärki?
+- Kas keeletaseme ja teema valimine on arusaadav?
+- Kas digiprojekti valimine on lihtne?
+- Kas loovstuudiot on mugav kasutada?
+- Kas õpilane mõistab, kuidas digitaalne loovtöö toetab eesti keele õppimist?
+- Kas õpilasmentori roll on selge?
+- Kas tagasiside ja refleksiooni funktsioonid on kasutatavad?
 
-**Märkus:** kavandatud tegevusi ei esitata juba toimunutena. Dokumentatsioon kajastab tegelikku tööprotsessi.
+Testimise tulemused ja nende põhjal tehtud muudatused dokumenteeritakse.
 
-## 9. Tehniline info
+**Testimise plaan:** [testimine.md](docs/testimine.md)
 
-KeeleSilla prototüüp on loodud järgmiste veebitehnoloogiatega:
+## 15. Tehniline info
+
+KeeleSilla prototüüp on loodud järgmiste tehnoloogiatega:
 
 - HTML
 - CSS
 - JavaScript
 
-Prototüübi kood ja kujundus asuvad failis `index.html`.
+Prototüübi põhifail on `index.html`.
 
 ### Avaldamine
 
@@ -272,19 +379,30 @@ Veebileht on avaldatud GitHub Pagesi kaudu.
 - **Avaldamiskaust:** `/(root)`
 - **Veebileht:** https://elisavetgol.github.io/keelesild/
 
-### Repositooriumi failid
+### Repositooriumi struktuur
 
-- `index.html` – interaktiivne prototüüp;
-- `README.md` – projekti tutvustus ja dokumentatsioon;
-- `.nojekyll` – GitHub Pagesi seadistusfail;
-- `docs/` – kavandatud projektidokumentatsiooni kaust.
+```text
+keelesild/
+├── index.html
+├── README.md
+├── .nojekyll
+└── docs/
+    ├── projekti-kirjeldus.md
+    ├── persoonad.md
+    ├── kasutusstsenaariumid.md
+    ├── teooria.md
+    ├── ajakava.md
+    └── testimine.md
+```
 
-## 10. Kokkuvõte
+## 16. Kokkuvõte
 
-**KeeleSild** on õpilaste koostöisel õppimisel ja õpilasmentorlusel põhineva digitaalse õpikeskkonna prototüüp.
+**KeeleSild ühendab eesti keele õppimise, digiloovuse ja õpilasmentorluse.**
 
-Projekti keskne idee on, et eesti keele õppimine ei piirdu ainult sõnavara ja grammatikaharjutustega.
+Õpilased saavad kasutada eesti keelt praktilistes ja tähenduslikes olukordades, luues erinevaid digitaalseid projekte.
 
-Õppija saab kasutada eesti keelt tähenduslikes suhtlusolukordades, teha koostööd eakaaslastega, saada tagasisidet ning analüüsida oma arengut.
+Õppimine toimub iseseisva tegevuse, koostöö, tagasiside ja refleksiooni kaudu.
 
-KeeleSild ühendab keeleõppe, suhtlemise ja koostöö, luues silla eri koolide õpilaste vahel.
+KeeleSilla eesmärk on näidata, kuidas digitehnoloogiad võivad muuta eesti keele õppimise loovamaks, praktilisemaks ja koostöisemaks.
+
+Prototüüp on esialgne näidislahendus, mida arendatakse edasi kasutajate vajaduste ja tagasiside põhjal.
