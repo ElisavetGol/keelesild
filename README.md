@@ -1,30 +1,20 @@
-# KeeleSild
+# KeeleSild – interaktiivne õpikeskkonna prototüüp
 
-**KeeleSild** on eestikeelse kasutajaliidesega interaktiivne õpikeskkonna prototüüp õpilastele. Õppeprojekti eesmärk on toetada eesti keele praktikat ning tutvustada õpilasmentorluse ja eri koolide koostöö ideed.
+Õpilastele mõeldud veebipõhine eesti keele õpikeskkonna **näidisprototüüp**.
 
-## Sihtrühmad
-- Eesti keelt õppivad õpilased.
-- Eesti emakeelega õpilased, kes soovivad vabatahtliku õpilasmentorina kaaslasi toetada.
+## Mida saab katsetada?
+- Õppija valib keeletaseme A1, A2, B1, B2 või C1.
+- Samad kuus teemat pakuvad igal keeletasemel eraldi õpieesmärki.
+- Õppija tutvub sõnavaraga ja teeb enesekontrolli.
+- Õppija valmistab ette õpilasmentorile küsimusi ja märgib vestlusülesande tehtuks.
+- Õppija koostab ühisprojekti näidiskavandi.
+- Õpilasmentori näidisvaates saab projekti lugeda ja anda tagasisidet.
+- Õppija saab tagasisidet lugeda, reflekteerida ja vaadata edusamme.
 
-## Prototüübi funktsioonid
-- Kaks erinevat navigeerimisvaadet: **Õppija** ja **Õpilasmentor**.
-- Kuus lühikest õppemoodulit: tutvumine, koolipäev, hobid, kodulinn, igapäevased olukorrad, koostöö.
-- Sõnavara, näitelaused, enesekontroll ja väikesed praktilised väljakutsed.
-- Ühisprojekti „Minu kodulinn” koostamine ja näidisesitamine.
-- Mentori näidistagasiside ning õppija võimalus seejärel projekti muuta.
-- Demo-kogukond ja õpimärgid.
-- Kohanduv mobiilivaade.
-
-## Piirangud ja ohutus
-See on **brauserisisene demonstratsioon**, mitte valmis suhtlusplatvorm alaealistele. Andmed salvestatakse üksnes sama brauseri `localStorage`-isse; kasutajakontosid, andmebaasi, sõnumite edastamist ega tegelikke koolidevahelisi ühendusi veel ei ole. Rolli vahetamine simuleerib kahe kasutaja koostööd **samas brauseris**. Palume mitte sisestada isikuandmeid.
-
-Tegelikuks kasutuselevõtuks on vaja turvalist autentimist, kasutajaõigusi, õpetaja juhendamist, modereerimist ja andmekaitse nõuete täitmist.
+## Tähtsad piirangud
+See on **staatiline demo**. Kasutajakontosid, päris sõnumeid, õpetajatepoolset õpipaaride määramist ega reaalajas koostööd veel pole. Andmed salvestatakse ainult selle brauseri localStorage'i. Õppetekstid ja tasemed on esialgsed näidised, mitte CEFR-taseme hindamise test. Prototüüpi ei tohi kasutada päris õpilaste isikuandmete talletamiseks.
 
 ## GitHub Pages
-1. Loo GitHubis uus avalik hoidla nimega `keelesild`.
-2. Laadi sellesse hoidla juurkausta `index.html` ja `README.md`.
-3. Ava **Settings → Pages → Build and deployment → Deploy from a branch**.
-4. Vali **main** ja **/(root)** ning salvesta.
-5. Veebilehe aadress on tavaliselt `https://KASUTAJANIMI.github.io/keelesild/`.
+Laadi faili `index.html`, `README.md` ja `.nojekyll` uue repositooriumi juurkausta. Vali **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-Prototüüp ei kasuta väliseid teeke ega ehitussamme. Ava `index.html` lokaalselt või avalda GitHub Pagesis.
+Kui soovid asendada olemasolevat prototüüpi, salvesta esmalt olemasoleva `index.html` koopia. Seejärel asenda GitHubis **ainult** `index.html` ja kinnita muudatus.
